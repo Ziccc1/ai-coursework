@@ -1,0 +1,23 @@
+{
+  "seed": 42,
+  "augmentation": "E",
+  "baseline_80": {
+    "epochs": 80,
+    "best_epoch": 75,
+    "best_accuracy": 0.9432,
+    "last_accuracy": 0.9416,
+    "last_ten_mean_accuracy": 0.94112,
+    "last_ten_mean_loss": 0.2788921997070313,
+    "training_seconds": 9292.05161939998
+  },
+  "supplement_120": {
+    "epochs": 120,
+    "best_epoch": 103,
+    "best_accuracy": 0.9452,
+    "last_accuracy": 0.9412,
+    "last_ten_mean_accuracy": 0.94168,
+    "last_ten_mean_loss": 0.2979900024414063,
+    "training_seconds": 8265.21235419996
+  },
+  "best_accuracy_difference_pp": 0.20000000000000018
+}

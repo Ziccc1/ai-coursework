@@ -1,0 +1,44 @@
+{
+  "split_seed": 42,
+  "training": {
+    "epochs": 80,
+    "batch_size": 128,
+    "warmup_epochs": 5,
+    "learning_rate": 0.0005,
+    "weight_decay": 0.01,
+    "workers": 0
+  },
+  "normalization": {
+    "mean": [0.485, 0.456, 0.406],
+    "std": [0.229, 0.224, 0.225]
+  },
+  "augmentation": {
+    "padding": 4,
+    "flip_probability": 0.5,
+    "brightness_probability": 0.5,
+    "brightness_factors": [0.65, 1.35],
+    "erase_probability": 0.35,
+    "erase_area": [0.04, 0.16],
+    "erase_ratio": [0.75, 1.3333333333333333]
+  },
+  "evaluation": {
+    "dark_factors": {"dark_light": 0.75, "dark_heavy": 0.5},
+    "occlusion_sizes": {"occ_light": 8, "occ_heavy": 12},
+    "occlusion_seed": 129
+  },
+  "policies": {
+    "B": {"brightness": false, "occlusion": false},
+    "C": {"brightness": true, "occlusion": false},
+    "D": {"brightness": false, "occlusion": true},
+    "E": {"brightness": true, "occlusion": true}
+  },
+  "experiments": {
+    "B": {"model": "cnn", "pretrained": false, "policy": "B"},
+    "C": {"model": "cnn", "pretrained": false, "policy": "C"},
+    "D": {"model": "cnn", "pretrained": false, "policy": "D"},
+    "E": {"model": "cnn", "pretrained": false, "policy": "E"},
+    "R1": {"model": "resnet18", "pretrained": false, "policy": "selected"},
+    "R2": {"model": "resnet18", "pretrained": true, "policy": "selected"},
+    "S": {"model": "cnn_se", "pretrained": false, "policy": "selected"}
+  }
+}

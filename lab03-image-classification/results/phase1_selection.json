@@ -1,0 +1,109 @@
+{
+  "profile": "formal",
+  "policy": "E",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "best_val_accuracy_by_seed": {
+    "B": [
+      0.9138,
+      0.915,
+      0.915
+    ],
+    "C": [
+      0.9158,
+      0.9186,
+      0.9176
+    ],
+    "D": [
+      0.915,
+      0.918,
+      0.9186
+    ],
+    "E": [
+      0.9194,
+      0.9172,
+      0.9194
+    ]
+  },
+  "mean_best_val_accuracy": {
+    "B": 0.9146,
+    "C": 0.9173333333333333,
+    "D": 0.9172,
+    "E": 0.9186666666666666
+  },
+  "protocol": {
+    "split_seed": 42,
+    "training": {
+      "epochs": 80,
+      "batch_size": 128,
+      "warmup_epochs": 5,
+      "learning_rate": 0.0005,
+      "weight_decay": 0.01,
+      "workers": 0
+    },
+    "normalization": {
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ]
+    },
+    "evaluation": {
+      "dark_factors": {
+        "dark_light": 0.75,
+        "dark_heavy": 0.5
+      },
+      "occlusion_sizes": {
+        "occ_light": 8,
+        "occ_heavy": 12
+      },
+      "occlusion_seed": 129
+    },
+    "augmentation": {
+      "padding": 4,
+      "flip_probability": 0.5,
+      "brightness_probability": 0.5,
+      "brightness_factors": [
+        0.65,
+        1.35
+      ],
+      "erase_probability": 0.35,
+      "erase_area": [
+        0.04,
+        0.16
+      ],
+      "erase_ratio": [
+        0.75,
+        1.3333333333333333
+      ]
+    }
+  },
+  "augmentation": {
+    "padding": 4,
+    "flip_probability": 0.5,
+    "brightness_probability": 0.5,
+    "brightness_factors": [
+      0.65,
+      1.35
+    ],
+    "erase_probability": 0.35,
+    "erase_area": [
+      0.04,
+      0.16
+    ],
+    "erase_ratio": [
+      0.75,
+      1.3333333333333333
+    ],
+    "brightness": true,
+    "occlusion": true
+  }
+}
